@@ -15,7 +15,7 @@ The league will be composed of the original 6 NHL teams. The initial data for th
 # Use Cases
   
 The following use cases will be incorporated in the class HockeyLeague:
-HockeyLeague Contructor
+## HockeyLeague Contructor
 
 The constructor will be responisble for creating the hockey teams and the rosters of each team. The rosters for the six teams will be read in from a text file. The rosters must adhere to the above rule after import.
 playGame
@@ -35,8 +35,7 @@ getPlayer
 The method shall return a reference to an existing player.
 getTeam
 
-The method shall return a reference to a team. I have created Javadocs for the application. You can find the index file here:
-Procedure
+The method shall return a reference to a team. I have created [JavaDocs](http://uregina.ca/~douglatr/ENSE%20475/Labs/HockeySimulation/doc/index.html)for the application. # Procedure
 
 The application is already written, however the software engineer did not test much of their program. In fact, the rosters are not saved to disk at the moment (No Persistence). You will not be addressing this deficiency.
 You, as the test engineer, are responsible for ensuring functionality of the application. If the program is incomplete, you are required to perform software fixes to ensure functionality. Track the bugs you find in a spreadsheet. Indicate the file you are changing, the line of code where the bug exists, and a description of its deficiency. Use JUnit and DJUnit as your testing tools.
